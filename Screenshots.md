@@ -2,7 +2,7 @@ Screenshots
 
 overall
 
-![img](../screenshots/v0.1.5/overall-screenshot.png)
+![img](screenshots/v0.1.5/overall-screenshot.png)
 
 vim
 
