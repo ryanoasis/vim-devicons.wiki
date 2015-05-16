@@ -18,7 +18,9 @@ vim-airline statusline
 
 vim-airline tabline
 
-![img](screenshots/v0.4.2/airline-tabline.png)
+![img](screenshots/v0.4.2/airline-tabline-1.png)
+
+![img](screenshots/v0.4.2/airline-tabline-2.png)
 
 glyph set test
 
