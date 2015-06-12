@@ -1,0 +1,19 @@
+set nocompatible " use vim defaults
+filetype off " filetype needs to be off before Vundle
+
+set rtp+=$HOME/.vim/bundle/Vundle.vim " set the runtime path to include Vundle and initialize
+
+let path='~/.vim/bundle'
+call vundle#begin(path)
+Plugin 'bling/vim-airline'
+Plugin 'gmarik/Vundle.vim' " let Vundle manage Vundle
+Plugin 'scrooloose/nerdtree'
+Plugin 'ryanoasis/vim-webdevicons'
+call vundle#end()
+
+filetype plugin indent on " required
+
+let g:airline_powerline_fonts=1
+set guifont=DroidSansMonoPLNerd:h12
+set encoding=utf-8
+
