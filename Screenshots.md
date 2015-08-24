@@ -29,3 +29,7 @@ glyph set test
 different patched fonts sample
 
 ![img](screenshots/v0.4.2/different-fonts-sample.png)
+
+logos
+
+![img](screenshots/v0.5.x/branding-logo.png)
