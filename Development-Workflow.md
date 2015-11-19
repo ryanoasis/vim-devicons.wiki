@@ -1,5 +1,3 @@
-# vim-devicons wiki
-
 ## Branch Conventions
 
 Only time-critical bugfixes go directly into master.
