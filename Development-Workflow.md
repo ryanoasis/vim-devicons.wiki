@@ -1,19 +1,19 @@
-## Branch Conventions
+### Branch Conventions
 
 Only time-critical bugfixes go directly into master.
 
-## Versions
+### Versions
 
 vim-devicons uses, at least to the best of my ability, [semantic versioning](http://semver.org/).
 
 
-## Automated Testing
+### Automated Testing
 
 todo - it is coming
 
-## Issues
+### Issues
 
-## New release workflow
+### New release workflow
 
 * pull latest `master` branch
 * create new versioned branch "MAJOR.MINOR.PATCH", e.g. `0.5.3`
@@ -21,6 +21,7 @@ todo - it is coming
 * commit any general issue fixes/updates that go in the milestone
 * update the readme if applicable
 * update the changelog
+* update internal version references in all `.vim` files that have them
 * regenerate the vim doc automagically with `html2vimdoc`
  * e.g. 
   ```bash
