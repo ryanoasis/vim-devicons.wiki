@@ -1,6 +1,6 @@
 ### Branch Conventions
 
-Only time-critical bugfixes go directly into master.
+Only time-critical bugfixes or possibly trivial doc changes go directly into `master`.
 
 ### Versions
 
@@ -22,7 +22,7 @@ todo - it is coming
 * update the readme if applicable
 * update the changelog
 * update internal version references in all `.vim` files that have them
-* regenerate the vim doc automagically with `html2vimdoc`
+* regenerate the vim doc automatically with `html2vimdoc`
  * e.g. 
   ```bash
   cd ~
@@ -32,4 +32,4 @@ todo - it is coming
 * push the new branch
 * merge to `master`
 * create tag
-* push lastest `master`
+* push latest `master`
