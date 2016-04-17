@@ -1,3 +1,7 @@
+<h1 align="center">
+	<img src="https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.8.x/branding-logo.png" alt="Vim Devicons" />
+</h1>
+
 ## Example configurations (vimrc)
 
 * [Sample Windows vimrc configuration 1](samples/v0.7.x/.vimrc-windows-1)
