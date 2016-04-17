@@ -1,14 +1,19 @@
+<h1 align="center">
+	<img src="https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.8.x/branding-logo.png" alt="Vim Devicons" />
+</h1>
+
+
 ### Branch Conventions
 
 Only time-critical bug fixes or possibly trivial doc changes go directly into the `master` branch.
 
 ### Versions
 
-vim-devicons uses, at least as well as it can, [semantic versioning](http://semver.org/).
+Vim Devicons uses, at least as well as it can, [semantic versioning](http://semver.org/).
 
 Each release will have a branch and corresponding tag:
-* branch MAJOR.MINOR.PATCH, e.g. `0.5.3`
-* tag vMAJOR.MINOR.PATCH `v0.5.3`
+* branch _MAJOR.MINOR.PATCH_, e.g. `0.5.3`
+* tag _vMAJOR.MINOR.PATCH_ `v0.5.3`
 
 ### Automated Testing
 
