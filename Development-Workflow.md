@@ -1,26 +1,35 @@
 ### Branch Conventions
 
-Only time-critical bugfixes or possibly trivial doc changes go directly into `master`.
+Only time-critical bug fixes or possibly trivial doc changes go directly into the `master` branch.
 
 ### Versions
 
-vim-devicons uses, at least to the best of my ability, [semantic versioning](http://semver.org/).
+vim-devicons uses, at least as well as it can, [semantic versioning](http://semver.org/).
 
+Each release will have a branch and corresponding tag:
+* branch MAJOR.MINOR.PATCH, e.g. `0.5.3`
+* tag vMAJOR.MINOR.PATCH `v0.5.3`
 
 ### Automated Testing
 
-todo - it is coming
+todo
 
 ### Issues
 
 ### New release workflow
 
 * pull latest `master` branch
-* create new versioned branch "MAJOR.MINOR.PATCH", e.g. `0.5.3`
+* create new versioned branch
+  * "MAJOR.MINOR.PATCH"
+  * e.g. `0.5.3`
 * merge any PRs that go in the milestone
 * commit any general issue fixes/updates that go in the milestone
 * update the readme if applicable
 * update the changelog
+  * create new list item for the release
+  * create new list items for each new merged PR, fix, update, etc
+    * for PRs make sure to add `@` for attribution to person who made the PR
+    * prefix an appropriate verb in past tense for each (Updated, Added, Fixed, Improved, Changed)
 * update internal version references in all `.vim` files that have them
 * regenerate the vim doc automatically with `html2vimdoc`
  * e.g. 
@@ -30,6 +39,13 @@ todo - it is coming
   cd ~/projects/vim-devicons/
   ```
 * push the new branch
+  * `git push -u origin <new_branch_name>`
 * merge to `master`
 * create tag
-* push latest `master`
+  * "vMAJOR.MINOR.PATCH"
+  * i.e. same as branch name but with prefixed with a 'v'
+* push latest `master` and tag
+  * `git push origin master`
+  * `git push --tags`
+* add new release on GitHub
+  * basically copy and paste the version changes from the changelog
