@@ -2,36 +2,36 @@
 	<img src="https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.8.x/branding-logo.png" alt="Vim Devicons" />
 </h1>
 
-overall
+## Overall
 
 ![img](screenshots/v0.4.2/overall-screenshot.png)
 
-vim
+## Vim
 
 ![img](screenshots/v0.4.2/vim.png)
 
-nerdtree
+## Nerd Tree
 
 ![img](screenshots/v0.4.2/nerdtree.png)
 
-vim-airline statusline
+## vim-airline statusline
 
 ![img](screenshots/v0.4.2/airline-statusline.png)
 
-vim-airline tabline
+## vim-airline tabline
 
 ![img](screenshots/v0.4.2/airline-tabline-1.png)
 
 ![img](screenshots/v0.4.2/airline-tabline-2.png)
 
-glyph set test
+## Glyph Set Test
 
 ![img](screenshots/v0.4.2/glyph-set-test.png)
 
-different patched fonts sample
+## Different patched fonts sample
 
 ![img](screenshots/v0.4.2/different-fonts-sample.png)
 
-logos
+## Logos
 
 ![img](screenshots/v0.5.x/branding-logo.png)
