@@ -50,7 +50,9 @@
 
 > How did you get color matching based on file type in nerdtree ?
 
-  * my current settings are from: https://github.com/scrooloose/nerdtree/issues/201#issuecomment-9954740
+  * You can either use this additional plugin: [vim-nerdtree-syntax-highlight](https://github.com/tiagofumo/vim-nerdtree-syntax-highlight) created by [@tiagofumo](https://github.com/tiagofumo)
+
+  * Or you can use my current settings from: https://github.com/scrooloose/nerdtree/issues/201#issuecomment-9954740
 
 	```vim
 	" NERDTress File highlighting
