@@ -42,6 +42,8 @@ todo
   cd ~
   html2vimdoc/bin/python ./vim-tools/html2vimdoc.py ~/projects/vim-devicons/readme.md > ~/projects/vim-devicons/doc/webdevicons.txt
   cd ~/projects/vim-devicons/
+  # for now do some basic search and replace to prevent issues with special characters:
+  sed -i 's/✅//' doc/webdevicons.txt
   ```
 * push the new branch
   * `git push -u origin <new_branch_name>`
