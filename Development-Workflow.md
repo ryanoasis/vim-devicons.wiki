@@ -54,7 +54,7 @@ todo
 * create tag
   * "vMAJOR.MINOR.PATCH"
   * i.e. same as branch name but with prefixed with a 'v'
-  * e.g. `git tag 0.5.3`
+  * e.g. `git tag v0.5.3`
 * push latest `master` and tag
   * `git push origin master`
   * `git push --tags`
