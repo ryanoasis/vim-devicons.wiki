@@ -26,7 +26,10 @@ todo
 * pull latest `master` branch
 * create new versioned branch
   * "MAJOR.MINOR.PATCH"
-  * e.g. `0.5.3`
+  * e.g. 
+   ```bash
+   git branch 0.5.3
+   ```
 * merge any PRs that go in the milestone
 * commit any general issue fixes/updates that go in the milestone
 * update the readme if applicable
