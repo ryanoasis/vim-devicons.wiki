@@ -133,3 +133,12 @@
   * check your current setting of `:updatetime?`
   * try setting `updatetime` in your `vimrc` to a lower value like `250`,
   for more info see: https://github.com/ryanoasis/vim-devicons/issues/153
+
+
+
+<!---
+Link References
+-->
+
+[Nerd Fonts]:https://github.com/ryanoasis/nerd-fonts
+[Nerd Font]:https://github.com/ryanoasis/nerd-fonts
