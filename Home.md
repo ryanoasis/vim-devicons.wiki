@@ -2,12 +2,12 @@
 	<img src="https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.8.x/branding-logo.png" alt="Vim Devicons" />
 </h1>
 
-[Development Workflow](../development-workflow)
+[Development Workflow](https://github.com/ryanoasis/vim-devicons/wiki/Development-Workflow)
 
-[Examples](../examples)
+[Examples](https://github.com/ryanoasis/vim-devicons/wiki/examples)
 
-[FAQ](../faq)
+[FAQ](https://github.com/ryanoasis/vim-devicons/wiki/faq)
 
-[Screenshots](../screenshots)
+[Screenshots](https://github.com/ryanoasis/vim-devicons/wiki/screenshots)
 
-[Tests](../tests)
+[Tests](https://github.com/ryanoasis/vim-devicons/wiki/tests)
