@@ -1,10 +1,33 @@
-<h1 align="center">
+<h3 align="center">
   <img src="https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.8.x/branding-logo.png" alt="Vim Devicons" />
-</h1>
+</h3>
 
 ---
 
-> Why isn't it working? How come I don't see any icons ?
+**Table of Contents:**
+
+[**It's not working at all:**](#not-working-general)
+
+* [**Why isn't it working? How come I don't see any icons?**](#why-isnt-it-working-how-come-i-dont-see-any-icons)
+
+[**Syntax or color highlighting:**](#colors)
+
+* [**How did you get color matching based on file type in NERDtree?**](#how-did-you-get-color-matching-based-on-file-type-in-nerdtree)
+* [**How did you get color matching on just the glyph/icon in NERDtree?**](#how-did-you-get-color-matching-on-just-the-glyphicon-in-nerdtree)
+
+[**Re-sourcing `vimrc`:**](#sourcing)
+
+* [**How do I solve issues after re-sourcing my `vimrc`?**](#how-do-i-solve-issues-after-re-sourcing-my-vimrc)
+
+[**Weird artifacts after/on the glyphs:**](#artifacts)
+
+* [**Why do I have artifacts after (or instead) of icons?**](#why-do-i-have-artifacts-after-or-instead-of-icons)
+
+---
+
+<a name="not-working-general"></a>
+
+## Why isn't it working? How come I don't see any icons?
 
   * Are you using the patched font provided in the separate repo ([Nerd Fonts]) or are you patching your own?
   * _NOTE:_ if running vim and no font set it will default to the terminal font that is set
@@ -48,7 +71,9 @@
 
 ---
 
-> How did you get color matching based on file type in nerdtree ?
+<a name="colors"></a>
+
+## How did you get color matching based on file type in NERDtree?
 
   * You can either use this additional plugin: [vim-nerdtree-syntax-highlight](https://github.com/tiagofumo/vim-nerdtree-syntax-highlight) created by [@tiagofumo](https://github.com/tiagofumo)
 
@@ -88,7 +113,7 @@
 
 ---
 
-> How did you get color matching on just the glyph/icon in nerdtree ?
+## How did you get color matching on just the glyph/icon in NERDtree?
 
   * You can add something like this to your `vimrc`
 
@@ -109,7 +134,9 @@
 
 ---
 
-> How do I solve issues after re-sourcing my `vimrc` ?
+<a name="sourcing"></a>
+
+## How do I solve issues after re-sourcing my `vimrc`?
 
   * Try adding this to the bottom of your `vimrc`
 
@@ -121,24 +148,31 @@
 
 ---
 
-> Why do I have artifacts after (or instead) of icons ?
+<a name="artifacts"></a>
+
+## Why do I have artifacts after (or instead) of icons?
 
   * Dots after icons in NERDTree (on GVim), try:
+
   ```vim
   autocmd FileType nerdtree setlocal nolist
   ```
-  per: https://github.com/ryanoasis/vim-devicons/issues/110#issue-103801335
+
+  source: [Issue #110]
 
 * Newly created files in NERDTree are slow to show the glyph (icon)
   * check your current setting of `:updatetime?`
   * try setting `updatetime` in your `vimrc` to a lower value like `250`,
-  for more info see: https://github.com/ryanoasis/vim-devicons/issues/153
+  for more info see: [Issue #153]
 
 
 
 <!---
 Link References
 -->
+
+[Issue #153]:https://github.com/ryanoasis/vim-devicons/issues/153
+[Issue #110]:https://github.com/ryanoasis/vim-devicons/issues/110#issue-103801335
 
 [Nerd Fonts]:https://github.com/ryanoasis/nerd-fonts
 [Nerd Font]:https://github.com/ryanoasis/nerd-fonts
