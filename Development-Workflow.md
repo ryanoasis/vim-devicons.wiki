@@ -14,6 +14,7 @@ Theses details are for contributors not general VimDevIcon plugin users :wink:
 0. [Automated Testing](#automated-testing)
 0. [Issues](#issues)
 0. [New Release Workflow](#new-release-workflow)
+0. [New Release Vimscripts Upload](#new-release-vimscripts-upload)
 0. [Code Standards](#code-standards)
 
 ---
@@ -87,6 +88,27 @@ Submitted issues should follow the [Issue Template][] as close as possible
   * `git push --tags`
 * add new release on GitHub
   * basically copy and paste the version changes from the changelog
+* Finally download release zip and upload to VimScripts
+
+## New Release VimScripts Upload
+
+* Download latest release zip
+* Rename the zip file slightly:
+ * Rename zip file from `vim-devicons-x.x.x.zip` to `vim-devicons-vx.x.x.zip`
+* Make some necessary tweaks to a few files in the zip:
+ * Rename root folder
+  * Rename from `vim-devicons-x.x.x` to just `vim-devicons`
+ * Edit `readme.md` and add the follow mirror disclaimer to the very top followed by a new line:
+
+   ```
+   **NOTE: This is just a mirror, official repo is here: https://github.com/ryanoasis/vim-devicons**
+   ```
+* Save all changes and close the zip
+* Re-open zip and verify changes saved
+
+* Upload latest release zip to [VimScripts][]: http://www.vim.org/scripts/script.php?script_id=5114
+ * For "**script version**" enter `vx.x.x`
+ * For "**version comment**" enter `https://github.com/ryanoasis/vim-devicons/releases/tag/vx.x.x`
 
 ## Code Standards
 
@@ -102,3 +124,4 @@ Link References
 [Vim-tools]:https://github.com/xolox/vim-tools
 [Vint]:https://github.com/Kuniwak/vint
 [Google Vimscript Style Guide]:https://google.github.io/styleguide/vimscriptguide.xml
+[VimScripts]:http://www.vim.org/scripts/index.php
