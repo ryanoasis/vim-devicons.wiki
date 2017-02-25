@@ -6,7 +6,7 @@
 
 [Examples](https://github.com/ryanoasis/vim-devicons/wiki/examples)
 
-[FAQ](https://github.com/ryanoasis/vim-devicons/wiki/faq)
+[FAQ & Troubleshooting](https://github.com/ryanoasis/vim-devicons/wiki/FAQ-&-Troubleshooting)
 
 [Screenshots](https://github.com/ryanoasis/vim-devicons/wiki/screenshots)
 
