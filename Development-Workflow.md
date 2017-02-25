@@ -70,7 +70,7 @@ Submitted issues should follow the [Issue Template][] as close as possible
  * e.g. 
   ```bash
   cd ~/vim-tools
-  html2vimdoc/bin/python ./html2vimdoc.py ~/projects/vim-devicons/readme.md > ~/projects/vim-devicons/doc/webdevicons.txt
+  html2vimdoc/bin/python ./html2vimdoc.py --file=devicons ~/projects/vim-devicons/readme.md > ~/projects/vim-devicons/doc/webdevicons.txt
   cd ~/projects/vim-devicons/
   # for now do some basic search and replace to prevent issues with special characters:
   sed -i 's/✅//' doc/webdevicons.txt
