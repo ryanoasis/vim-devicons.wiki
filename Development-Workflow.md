@@ -1,27 +1,54 @@
-<h1 align="center">
+<h3 align="center">
 	<img src="https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.8.x/branding-logo.png" alt="Vim Devicons" />
-</h1>
+</h3>
 
+Theses details are for contributors not general VimDevIcon plugin users :wink: 
 
-### Branch Conventions
+---
+
+**Table of Contents:**
+
+0. [Prerequisites](#prerequisites)
+0. [Branch Conventions](#branch-conventions)
+0. [Versions](#versions)
+0. [Automated Testing](#automated-testing)
+0. [Issues](#issues)
+0. [New Release Workflow](#new-release-workflow)
+0. [Code Standards](#code-standards)
+
+---
+
+## Prerequisites
+
+* Git
+* Python 2 and/or Python 3
+* [Vim-tools][] (specifically `html2vimdoc`)
+ * Follow install and setup instructions: https://github.com/xolox/vim-tools#dependencies
+ * Apply temporary fix: https://github.com/xolox/vim-tools/issues/10#issuecomment-262415272
+* [Vint][]
+ * `pip install vim-vint`
+
+## Branch Conventions
 
 Only time-critical bug fixes or possibly trivial doc changes go directly into the `master` branch.
 
-### Versions
+## Versions
 
-Vim Devicons uses, at least as well as it can, [semantic versioning](http://semver.org/).
+VimDevIcons uses, at least as well as it can, [Semantic Versioning][].
 
 Each release will have a branch and corresponding tag:
 * branch _MAJOR.MINOR.PATCH_, e.g. `0.5.3`
 * tag _vMAJOR.MINOR.PATCH_ `v0.5.3`
 
-### Automated Testing
+## Automated Testing
 
-todo
+_todo_
 
-### Issues
+## Issues
 
-### New release workflow
+Submitted issues should follow the [Issue Template][] as close as possible
+
+## New Release Workflow
 
 * pull latest `master` branch
 * create new versioned branch
@@ -42,8 +69,8 @@ todo
 * regenerate the vim doc automatically with `html2vimdoc`
  * e.g. 
   ```bash
-  cd ~
-  html2vimdoc/bin/python ./vim-tools/html2vimdoc.py ~/projects/vim-devicons/readme.md > ~/projects/vim-devicons/doc/webdevicons.txt
+  cd ~/vim-tools
+  html2vimdoc/bin/python ./html2vimdoc.py ~/projects/vim-devicons/readme.md > ~/projects/vim-devicons/doc/webdevicons.txt
   cd ~/projects/vim-devicons/
   # for now do some basic search and replace to prevent issues with special characters:
   sed -i 's/✅//' doc/webdevicons.txt
@@ -60,3 +87,18 @@ todo
   * `git push --tags`
 * add new release on GitHub
   * basically copy and paste the version changes from the changelog
+
+## Code Standards
+
+* Follow [Vint][]
+* Follow [Google Vimscript Style Guide][]
+
+<!---
+Link References
+-->
+
+[Semantic Versioning]:http://semver.org/
+[Issue Template]:https://github.com/ryanoasis/vim-devicons/blob/master/.github/ISSUE_TEMPLATE.md
+[Vim-tools]:https://github.com/xolox/vim-tools
+[Vint]:https://github.com/Kuniwak/vint
+[Google Vimscript Style Guide]:https://google.github.io/styleguide/vimscriptguide.xml
