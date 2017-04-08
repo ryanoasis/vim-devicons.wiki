@@ -1,6 +1,3 @@
-<h1 align="center">
-	<img src="https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.8.x/branding-logo.png" alt="VimDevIcons" />
-</h1>
 
 **[Development Workflow](https://github.com/ryanoasis/vim-devicons/wiki/Development-Workflow)**
 
