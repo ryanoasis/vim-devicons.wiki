@@ -1,5 +1,5 @@
 
-**[Development Workflow](https://github.com/ryanoasis/vim-devicons/wiki/Development-Workflow)**
+### [Development Workflow](https://github.com/ryanoasis/vim-devicons/wiki/Development-Workflow)
 
 **[Examples](https://github.com/ryanoasis/vim-devicons/wiki/examples)**
 
