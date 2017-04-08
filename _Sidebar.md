@@ -7,25 +7,16 @@
 
 ### [Screenshots](https://github.com/ryanoasis/vim-devicons/wiki/screenshots)
 
-#### [Vim Airline](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#vim-airline)
-
-#### [CtrlP](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#ctrlp)
-
-#### [Powerline](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#powerline)
-
-#### [Unite](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#unite)
-
-#### [Denite (coming soon)](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#denite)
-
-#### [lightline.vim](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#lightlinevim)
-
-#### [vim-startify](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#vim-startify)
-
-#### [vimfiler](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#vimfiler)
-
-#### [nerdtree-git-plugin](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#nerdtree-git-plugin)
-
-#### [flagship](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#flagship)
+* [Vim Airline](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#vim-airline)
+* [CtrlP](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#ctrlp)
+* [Powerline](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#powerline)
+* [Unite](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#unite)
+* [Denite (coming soon)](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#denite)
+* [lightline.vim](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#lightlinevim)
+* [vim-startify](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#vim-startify)
+* [vimfiler](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#vimfiler)
+* [nerdtree-git-plugin](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#nerdtree-git-plugin)
+* [flagship](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#flagship)
 
 ### [Tests](https://github.com/ryanoasis/vim-devicons/wiki/tests)
 
