@@ -7,6 +7,7 @@
 
 ### [Screenshots](https://github.com/ryanoasis/vim-devicons/wiki/screenshots)
 
+* [NERDTree](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#nerdtree)
 * [Vim Airline](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#vim-airline)
 * [CtrlP](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#ctrlp)
 * [Powerline](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#powerline)
