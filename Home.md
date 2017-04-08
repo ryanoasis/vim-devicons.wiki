@@ -8,6 +8,8 @@
 
 ### [FAQ & Troubleshooting](https://github.com/ryanoasis/vim-devicons/wiki/FAQ-&-Troubleshooting)
 
+### [Real World Mentions & Usage (Sightings)](Real-World-Mentions-&-Usage-(Sightings))
+
 ### [Screenshots](https://github.com/ryanoasis/vim-devicons/wiki/screenshots)
 
 ### [Tests](https://github.com/ryanoasis/vim-devicons/wiki/tests)
