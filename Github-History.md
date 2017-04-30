@@ -26,4 +26,9 @@ vim viml vim-plugins vim-scripts theme icons nerd-fonts filetype
 
 vim viml vim-plugins vim-scripts theme icons nerd-fonts filetype nerdtree vim-airline statusline glyph-icons visualization visualisation powerline
 
+#### notes
 
+- logo bar vim and logo > color > color balance: red: 26; green: 94; blue: -28
+- logo bar utf-8 bomb and system logo > color > color balance: red: 81; green: 41; blue: 16
+- ln and cn > color > hue saturation: hue: -65; lightness: 0; saturation: 90
+- for other dark text: 
