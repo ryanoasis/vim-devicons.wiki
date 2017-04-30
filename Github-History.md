@@ -6,23 +6,24 @@
 
 ## Project Descriptions
 
-> Since ~2015 ? to Jun 11 2016:
+### Since ~2015 ? to Jun 11 2016:
 
 :symbols: adds font icons (glyphs ★♨☢) to programming languages, libraries, and web developer filetypes for: NERDTree, powerline, vim-airline, ctrlp, unite, lightline.vim, vim-startify, vimfiler, and flagship
 
-
-> Jun 11 2016:
+### Jun 11 2016:
 
 :symbols: Adds file type glyphs/icons to many popular Vim plugins such as: NERDTree, vim-airline, unite, vim-startify and many more
 
-### topics/tags
+#### topics/tags
 
 vim viml vim-plugins vim-scripts theme icons nerd-fonts filetype
 
-> 30/04/2017 (Apr 30):
+### 30/04/2017 (Apr 30):
 
 :symbols: Adds file type glyphs/icons to popular Vim plugins: NERDTree, vim-airline, Powerline, Unite, vim-startify and more
 
-### topics/tags
+#### topics/tags
 
 vim viml vim-plugins vim-scripts theme icons nerd-fonts filetype nerdtree vim-airline statusline glyph-icons visualization visualisation powerline
+
+
