@@ -7,7 +7,7 @@
 * [CtrlP](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#ctrlp)
 * [Powerline](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#powerline)
 * [Unite](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#unite)
-* [Denite (coming soon)](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#denite)
+* [Denite](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#denite)
 * [lightline.vim](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#lightlinevim)
 * [vim-startify](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#vim-startify)
 * [vimfiler](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#vimfiler)
