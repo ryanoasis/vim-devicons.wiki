@@ -23,6 +23,10 @@
 
 * [**Why do I have artifacts after (or instead) of icons?**](#why-do-i-have-artifacts-after-or-instead-of-icons)
 
+[**Fonts:**](#fonts)
+
+* [**Do I have to use a patched font such as Nerd Fonts?**](#do-i-have-to-use-a-patched-font-such-as-nerd-fonts)
+
 ---
 
 <a name="not-working-general"></a>
@@ -165,7 +169,15 @@
   * try setting `updatetime` in your `vimrc` to a lower value like `250`,
   for more info see: [Issue #153]
 
+---
 
+<a name="fonts"></a>
+
+## Do I have to use a patched font such as Nerd Fonts?
+
+VimDevIcons was desired to work with [Nerd Fonts], however you do *not* have to use a patched font or even Nerd Fonts specified glyphs. You have 2 main options:
+- fontconfig fallback (ref: [Issue #124]) (see: [Nerd Fonts `fontconfig`])
+- specify your own glyphs and/or use your own font (see: [Character Mappings])
 
 <!---
 Link References
@@ -173,6 +185,9 @@ Link References
 
 [Issue #153]:https://github.com/ryanoasis/vim-devicons/issues/153
 [Issue #110]:https://github.com/ryanoasis/vim-devicons/issues/110#issue-103801335
+[Issue #124]:https://github.com/ryanoasis/vim-devicons/issues/124
 
 [Nerd Fonts]:https://github.com/ryanoasis/nerd-fonts
 [Nerd Font]:https://github.com/ryanoasis/nerd-fonts
+[Nerd Fonts `fontconfig`]:https://github.com/ryanoasis/nerd-fonts/blob/master/10-nerd-font-symbols.conf
+[Character Mappings]:https://github.com/ryanoasis/vim-devicons#character-mappings
