@@ -56,7 +56,7 @@ Submitted issues should follow the [Issue Template][] as close as possible
   * "MAJOR.MINOR.PATCH"
   * e.g. 
    ```bash
-   git branch 0.5.3
+   git checkout -b 0.5.3
    ```
 * merge any PRs that go in the milestone
 * commit any general issue fixes/updates that go in the milestone
