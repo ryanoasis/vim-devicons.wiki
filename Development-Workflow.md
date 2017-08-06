@@ -77,7 +77,7 @@ Submitted issues should follow the [Issue Template][] as close as possible
   sed -i 's/✅//' doc/webdevicons.txt
   ```
 * push the new branch
-  * `git push -u origin <new_branch_name>`
+  * `git push -u origin <semver_based_branch_name>`
 * merge to `master`
 * create tag
   * "vMAJOR.MINOR.PATCH"
@@ -87,7 +87,7 @@ Submitted issues should follow the [Issue Template][] as close as possible
   * `git push origin master`
   * `git push --tags`
 * add new release on GitHub
-  * basically copy and paste the version changes from the changelog
+  * basically copy and paste the version changes from the `changelog.md`
 * Finally download release zip and upload to VimScripts
 
 ## New Release VimScripts Upload
