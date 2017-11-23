@@ -22,6 +22,7 @@
 [**Weird artifacts after/on the glyphs:**](#artifacts)
 
 * [**Why do I have artifacts after (or instead) of icons?**](#why-do-i-have-artifacts-after-or-instead-of-icons)
+* [**Square brackets around icons?**](#square-brackets-around-icons)
 
 [**Fonts:**](#fonts)
 
@@ -168,6 +169,30 @@
   * check your current setting of `:updatetime?`
   * try setting `updatetime` in your `vimrc` to a lower value like `250`,
   for more info see: [Issue #153]
+
+## Square brackets around icons
+
+  * By default if your Vim supports conceal you should not see these, debug steps:
+
+    * Check if the plugin feature is set (should be `1`):
+
+    ```vim
+    echo g:webdevicons_conceal_nerdtree_brackets
+    ```
+
+    * Check that your vim was compiled with the `conceal` feature (should be `+conceal`):
+
+    ```shell
+    # from terminal
+    vim --version | grep conceal
+    ```
+
+    * Check the `conceallevel` (should be `3`):
+
+    ```vim
+    set conceallevel?
+    ```
+
 
 ---
 
