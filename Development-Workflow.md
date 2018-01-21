@@ -68,6 +68,7 @@ Submitted issues should follow the [Issue Template][] as close as possible
   ```
 * commit any general issue fixes/updates that go in the milestone
 * update the readme if applicable
+  * Make sure to update the versioned image reference paths (if minor or greater version changed)
 * update the changelog
   * create new list item for the release
   * create new list items for each new merged PR, fix, update, etc
