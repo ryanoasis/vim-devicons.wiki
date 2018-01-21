@@ -58,7 +58,14 @@ Submitted issues should follow the [Issue Template][] as close as possible
    ```bash
    git checkout -b 0.5.3
    ```
-* merge any PRs that go in the milestone
+* merge any PRs that go in the milestone into the newly versioned branch
+  * e.g.
+  ```
+  git checkout -b THE_PR_BRANCH_NAME master
+  git pull https://github.com/THE_PR_BRANCH_URI THE_PR_REMOTE_BRANCH_NAME
+  git checkout master
+  git merge --no-ff THE_PR_BRANCH_NAME
+  ```
 * commit any general issue fixes/updates that go in the milestone
 * update the readme if applicable
 * update the changelog
