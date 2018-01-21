@@ -75,7 +75,7 @@ Submitted issues should follow the [Issue Template][] as close as possible
     * prefix an appropriate verb in past tense for each (Updated, Added, Fixed, Improved, Changed)
 * update internal version references in all `.vim` files that have them
 * regenerate the vim doc automatically with `html2vimdoc`
- * e.g. 
+  * e.g. 
   ```bash
   cd ~/vim-tools
   html2vimdoc/bin/python ./html2vimdoc.py --file=devicons ~/projects/vim-devicons/readme.md > ~/projects/vim-devicons/doc/webdevicons.txt
