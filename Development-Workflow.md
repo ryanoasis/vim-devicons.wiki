@@ -86,6 +86,8 @@ Submitted issues should follow the [Issue Template][] as close as possible
 * push the new branch
   * `git push -u origin <semver_based_branch_name>`
 * merge to `master`
+  * `git checkout master`
+  * `git merge <semver_based_branch_name>`
 * create tag
   * "vMAJOR.MINOR.PATCH"
   * i.e. same as branch name but with prefixed with a 'v'
