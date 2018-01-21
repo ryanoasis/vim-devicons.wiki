@@ -63,7 +63,7 @@ Submitted issues should follow the [Issue Template][] as close as possible
   ```
   git checkout -b THE_PR_BRANCH_NAME master
   git pull https://github.com/THE_PR_BRANCH_URI THE_PR_REMOTE_BRANCH_NAME
-  git checkout master
+  git checkout THE_VERSIONED_BRANCH
   git merge --no-ff THE_PR_BRANCH_NAME
   ```
 * commit any general issue fixes/updates that go in the milestone
