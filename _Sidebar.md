@@ -1,3 +1,5 @@
+### [Home](https://github.com/ryanoasis/vim-devicons/wiki)
+
 ### [FAQ & Troubleshooting](https://github.com/ryanoasis/vim-devicons/wiki/FAQ-&-Troubleshooting)
 
 ### [Screenshots](https://github.com/ryanoasis/vim-devicons/wiki/screenshots)
