@@ -78,6 +78,46 @@
        y1="61.183174"
        x2="167.33707"
        y2="61.183174" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5969"
+       id="linearGradient6310"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(17.546411,232.81771)"
+       x1="24.678671"
+       y1="61.183174"
+       x2="167.33707"
+       y2="61.183174" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5969"
+       id="linearGradient6316"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="translate(17.546411,232.81771)"
+       x1="24.678671"
+       y1="61.183174"
+       x2="167.33707"
+       y2="61.183174" />
+    <linearGradient
+       y2="61.183174"
+       x2="167.33707"
+       y1="61.183174"
+       x1="24.678671"
+       gradientTransform="translate(17.546411,232.81771)"
+       gradientUnits="userSpaceOnUse"
+       id="linearGradient6325"
+       xlink:href="#linearGradient5969"
+       inkscape:collect="always" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient5969"
+       id="linearGradient6362"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(3.5433071,0,0,3.5433071,769.06672,-286.78067)"
+       x1="24.678671"
+       y1="61.183174"
+       x2="167.33707"
+       y2="61.183174" />
   </defs>
   <sodipodi:namedview
      id="base"
@@ -187,6 +227,19 @@
          style="letter-spacing:3.16875005px;fill:#d0d0cf;fill-opacity:1;stroke:#000000;stroke-width:4.482;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
          id="path5729"
          inkscape:connector-curvature="0" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:34.99999619px;line-height:1.25;font-family:Crillee;-inkscape-font-specification:Crillee;letter-spacing:0px;word-spacing:0px;fill:#999999;fill-opacity:1;stroke:url(#linearGradient6362);stroke-width:4.48228359;stroke-miterlimit:4;stroke-dasharray:none"
+         x="857.45972"
+         y="-37.989166"
+         id="text3701-3-0-4"><tspan
+           sodipodi:role="line"
+           id="tspan3699-5-8"
+           x="857.45972"
+           y="-37.989166"
+           style="font-size:80px;fill:#d0d0cf;fill-opacity:1;stroke:url(#linearGradient6362);stroke-width:4.48228359;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"><tspan
+             style="letter-spacing:3.16875005px;stroke:url(#linearGradient6362);stroke-width:4.48228359;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;paint-order:stroke markers fill"
+             id="tspan4720-6-3"> imDevIcons</tspan></tspan></text>
     </g>
     <g
        style="font-style:normal;font-weight:normal;font-size:40px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#19953f;fill-opacity:1;stroke:none;stroke-width:0.05;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
