@@ -201,8 +201,21 @@
 ## Do I have to use a patched font such as Nerd Fonts?
 
 VimDevIcons was desired to work with [Nerd Fonts], however you do *not* have to use a patched font or even Nerd Fonts specified glyphs. You have 2 main options:
-- fontconfig fallback (ref: [Issue #124]) (see: [Nerd Fonts `fontconfig`])
-- specify your own glyphs and/or use your own font (see: [Character Mappings])
+
+> fontconfig fallback
+
+1. Install the NERD Font symbol fonts:
+
+* [Symbols Nerd Font:style=1000-em](https://github.com/ryanoasis/nerd-fonts/blob/master/src/glyphs/Symbols-1000-em%20Nerd%20Font%20Complete.ttf)
+* [Symbols Nerd Font:style=2048-em](https://github.com/ryanoasis/nerd-fonts/blob/master/src/glyphs/Symbols-2048-em%20Nerd%20Font%20Complete.ttf)
+
+2. Install [10-nerd-font-symbols.conf](https://github.com/ryanoasis/nerd-fonts/blob/master/10-nerd-font-symbols.conf) for Fontconfig
+
+* for additional information see: [Issue #124] and [Nerd Fonts `fontconfig`]
+
+> Use your own glyph codepoints
+
+* specify your own glyphs and/or use your own font (see: [Character Mappings])
 
 <!---
 Link References
