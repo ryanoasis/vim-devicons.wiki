@@ -28,6 +28,8 @@
 
 * [**Do I have to use a patched font such as Nerd Fonts?**](#do-i-have-to-use-a-patched-font-such-as-nerd-fonts)
 
+[**Why does this exist? How did this start?**](#rationale)
+
 ---
 
 <a name="not-working-general"></a>
@@ -216,6 +218,14 @@ VimDevIcons was desired to work with [Nerd Fonts], however you do *not* have to 
 > Use your own glyph codepoints
 
 * specify your own glyphs and/or use your own font (see: [Character Mappings])
+
+---
+
+<a name="rationale"></a>
+
+## Rationale: Why does this exist? How did this start?
+
+After seeing the awesome theme for Atom (seti-ui) and the awesome plugins work done for NERDTree and vim-airline and wanting something like this for Vim I decided to create my first plugin.
 
 <!---
 Link References
