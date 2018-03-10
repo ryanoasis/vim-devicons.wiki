@@ -135,3 +135,10 @@ Link References
 [Vint]:https://github.com/Kuniwak/vint
 [Google Vimscript Style Guide]:https://google.github.io/styleguide/vimscriptguide.xml
 [VimScripts]:http://www.vim.org/scripts/index.php
+[Release-early-release-often]: https://en.wikipedia.org/wiki/Release_early,_release_often
+[KISS]: https://en.wikipedia.org/wiki/KISS_principle
+[GitFlow]: http://nvie.com/posts/a-successful-git-branching-model/
+[GitHub Flow]: http://scottchacon.com/2011/08/31/github-flow.html
+[gitflow-considered-harmful]: http://endoflineblog.com/gitflow-considered-harmful
+[follow-up-to-gitflow-considered-harmful]: http://endoflineblog.com/follow-up-to-gitflow-considered-harmful
+[a-succesful-git-branching-model-considered-harmful]: http://barro.github.io/2016/02/a-succesful-git-branching-model-considered-harmful/
