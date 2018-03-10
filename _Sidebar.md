@@ -1,6 +1,3 @@
-<h3 align="center">
-	<img src="https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.10.x/branding-logo.png" alt="VimDevIcons" />
-</h3>
 
 ### [Home](https://github.com/ryanoasis/vim-devicons/wiki)
 
