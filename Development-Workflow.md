@@ -9,6 +9,7 @@ Theses details are for contributors not general VimDevIcon plugin users :wink:
 **Table of Contents:**
 
 0. [Prerequisites](#prerequisites)
+0. [KISS Workflow*](#kiss-workflow)
 0. [Branch Conventions](#branch-conventions)
 0. [Versions](#versions)
 0. [Automated Testing](#automated-testing)
@@ -29,9 +30,30 @@ Theses details are for contributors not general VimDevIcon plugin users :wink:
 * [Vint][]
  * `pip install vim-vint`
 
+## KISS Workflow*
+
+> This describes the overall workflow and release methodology for the VimDevIcons project.
+
+### Goals
+
+- Keep contributor(s) barrier to entry as low as possible
+- _"[Release early, release often][Release-early-release-often]"_
+- [KISS (Keep it simple, stupid)][KISS]
+
+### Overview
+
+- `master` is basically the stable dev or nightly branch
+- Pull Requests are simply merged in (not rebased)
+- There are no squashing requirements at the moment
+- Each release will have a tag and a branch
+  - Tags will follow format of: `vMAJOR.MINOR.PATCH`
+  - Braches will follow format of: `MAJOR.MINOR.PATCH`
+
 ## Branch Conventions
 
-Only time-critical bug fixes or possibly trivial doc changes go directly into the `master` branch.
+~~Only time-critical bug fixes or possibly trivial doc changes go directly into the `master` branch.~~
+
+As of _10th March 2018_, VimDevIcons uses the KISS Workflow* to keep development momentum from being blocked by releases: Everything goes directly into the `master` after basic smoke test or review. `master` is basically dev or nightly branch, could break at anytime
 
 ## Versions
 
@@ -124,6 +146,8 @@ Submitted issues should follow the [Issue Template][] as close as possible
 
 * Follow [Vint][]
 * Follow [Google Vimscript Style Guide][]
+
+_*Based on [GitFlow][], [GitHub Flow][] and [a][gitflow-considered-harmful] [few][follow-up-to-gitflow-considered-harmful] [others][a-succesful-git-branching-model-considered-harmful] workflows_
 
 <!---
 Link References
