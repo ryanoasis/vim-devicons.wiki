@@ -4,6 +4,8 @@
 
 ### :sos: [FAQ & Troubleshooting](https://github.com/ryanoasis/vim-devicons/wiki/FAQ-&-Troubleshooting)
 
+### :inbox_tray: [Installation](https://github.com/ryanoasis/vim-devicons/wiki/Installation)
+
 ### :notebook_with_decorative_cover: [Detailed Features](https://github.com/ryanoasis/vim-devicons/wiki/Detailed-Features)
 
 ### :information_source: [Usage](https://github.com/ryanoasis/vim-devicons/wiki/usage)
