@@ -6,6 +6,8 @@
 
 ### :information_source: [Usage](https://github.com/ryanoasis/vim-devicons/wiki/usage)
 
+### :books: [Extra Configuration](https://github.com/ryanoasis/vim-devicons/wiki/Extra-Configuration)
+
 ### :framed_picture: [Screenshots](https://github.com/ryanoasis/vim-devicons/wiki/screenshots)
 
 ### :framed_picture: [Examples](https://github.com/ryanoasis/vim-devicons/wiki/examples)
