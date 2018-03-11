@@ -3,6 +3,8 @@
 
 ### [Usage](https://github.com/ryanoasis/vim-devicons/wiki/usage)
 
+### [Extra Configuration](https://github.com/ryanoasis/vim-devicons/wiki/Extra-Configuration)
+
 ### [FAQ & Troubleshooting](https://github.com/ryanoasis/vim-devicons/wiki/FAQ-&-Troubleshooting)
 
 ### [Screenshots](https://github.com/ryanoasis/vim-devicons/wiki/screenshots)
