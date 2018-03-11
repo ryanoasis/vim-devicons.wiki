@@ -4,6 +4,8 @@
 
 ### :sos: [FAQ & Troubleshooting](https://github.com/ryanoasis/vim-devicons/wiki/FAQ-&-Troubleshooting)
 
+### :information_source: [Usage](https://github.com/ryanoasis/vim-devicons/wiki/usage)
+
 ### :framed_picture: [Screenshots](https://github.com/ryanoasis/vim-devicons/wiki/screenshots)
 
 ### :framed_picture: [Examples](https://github.com/ryanoasis/vim-devicons/wiki/examples)
