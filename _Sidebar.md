@@ -1,6 +1,8 @@
 
 ### [Home](https://github.com/ryanoasis/vim-devicons/wiki)
 
+### [Installation](https://github.com/ryanoasis/vim-devicons/wiki/Installation)
+
 ### [Detailed Features](https://github.com/ryanoasis/vim-devicons/wiki/Detailed-Features)
 
 ### [Usage](https://github.com/ryanoasis/vim-devicons/wiki/usage)
