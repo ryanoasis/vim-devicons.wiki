@@ -2,7 +2,8 @@
 	<img src="https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.10.x/branding-logo.svg?sanitize=true" alt="VimDevIcons - Adds Icons to Your Plugins" />
 </h1>
 
-# Usage
+Usage
+-----
 
 If you installed and setup things correctly you should now see icons in the [supported plugins](#features)!
 
