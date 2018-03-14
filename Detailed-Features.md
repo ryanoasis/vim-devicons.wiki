@@ -23,6 +23,7 @@ Detailed Features
   * [vimfiler]
   * [flagship]
     * Support is **experimental** because the [API may be changing](https://github.com/tpope/vim-flagship/issues/6#issuecomment-116121220)
+  * [vim-workspace]
 * Supports byte order marker (BOM)
 * Customizable and extendable glyphs (icons) settings
   * ability to override defaults and use your own characters or glyphs
