@@ -42,7 +42,7 @@ Choose your favorite plugin manager
 
        ```vim
        :so ~/.vimrc
-       :PluginInstall
+       :PlugInstall
        ```
 
 #### Manual
