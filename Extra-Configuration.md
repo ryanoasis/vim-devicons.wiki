@@ -45,6 +45,11 @@ let g:webdevicons_enable_ctrlp = 1
 ```
 
 ```vim
+" adding to vim-startify screen
+let g:webdevicons_enable_startify = 1
+```
+
+```vim
 " adding to flagship's statusline
 let g:webdevicons_enable_flagship_statusline = 1
 ```
