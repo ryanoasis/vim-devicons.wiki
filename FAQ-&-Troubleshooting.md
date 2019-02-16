@@ -2,6 +2,7 @@
 	<img src="https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.10.x/branding-logo.svg?sanitize=true" alt="VimDevIcons - Adds Icons to Your Plugins" />
 </h1>
 
+FAQ
 ---
 
 **Table of Contents:**
