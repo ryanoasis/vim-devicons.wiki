@@ -186,7 +186,7 @@ FAQ
     * Check that your vim was compiled with the `conceal` feature (should be `+conceal`):
 
     ```shell
-    # from terminal
+    #### from terminal
     vim --version | grep conceal
     ```
 
