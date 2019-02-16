@@ -1,1 +1,1 @@
-zxcxv
+Vote for [VimDevIcons on vim.org](http://www.vim.org/scripts/script.php?script_id=5114)
