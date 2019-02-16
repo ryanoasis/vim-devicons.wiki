@@ -2,8 +2,8 @@
 	<img src="https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.10.x/branding-logo.svg?sanitize=true" alt="VimDevIcons - Adds Icons to Your Plugins" />
 </h1>
 
-Installation
-------------
+Detailed Installation
+---------------------
 
 <a name="install-step1"></a>
 ### Step 1 `Nerd Font`
