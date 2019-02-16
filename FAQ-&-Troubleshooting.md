@@ -35,7 +35,7 @@ FAQ
 
 <a name="not-working-general"></a>
 
-## Why isn't it working? How come I don't see any icons?
+### Why isn't it working? How come I don't see any icons?
 
   * Are you using the patched font provided in the separate repo ([Nerd Fonts]) or are you patching your own?
   * _NOTE:_ if running vim and no font set it will default to the terminal font that is set
@@ -81,7 +81,7 @@ FAQ
 
 <a name="colors"></a>
 
-## How did you get color matching based on file type in NERDtree?
+### How did you get color matching based on file type in NERDtree?
 
   * You can either use this additional plugin: [vim-nerdtree-syntax-highlight](https://github.com/tiagofumo/vim-nerdtree-syntax-highlight) created by [@tiagofumo](https://github.com/tiagofumo)
 
@@ -121,7 +121,7 @@ FAQ
 
 ---
 
-## How did you get color matching on just the glyph/icon in NERDtree?
+### How did you get color matching on just the glyph/icon in NERDtree?
 
   * You can add something like this to your `vimrc`
 
@@ -144,7 +144,7 @@ FAQ
 
 <a name="sourcing"></a>
 
-## How do I solve issues after re-sourcing my `vimrc`?
+### How do I solve issues after re-sourcing my `vimrc`?
 
   * Try adding this to the bottom of your `vimrc`
 
@@ -158,7 +158,7 @@ FAQ
 
 <a name="artifacts"></a>
 
-## Why do I have artifacts after (or instead) of icons?
+### Why do I have artifacts after (or instead) of icons?
 
   * Dots after icons in NERDTree (on GVim), try:
 
@@ -173,7 +173,7 @@ FAQ
   * try setting `updatetime` in your `vimrc` to a lower value like `250`,
   for more info see: [Issue #153]
 
-## Square brackets around icons
+### Square brackets around icons
 
   * By default if your Vim supports conceal you should not see these, debug steps:
 
@@ -196,12 +196,11 @@ FAQ
     set conceallevel?
     ```
 
-
 ---
 
 <a name="fonts"></a>
 
-## Do I have to use a patched font such as Nerd Fonts?
+### Do I have to use a patched font such as Nerd Fonts?
 
 VimDevIcons was desired to work with [Nerd Fonts], however you do *not* have to use a patched font or even Nerd Fonts specified glyphs. You have 2 main options:
 
@@ -224,7 +223,7 @@ VimDevIcons was desired to work with [Nerd Fonts], however you do *not* have to 
 
 <a name="rationale"></a>
 
-## Rationale: Why does this exist? How did this start?
+### Rationale: Why does this exist? How did this start?
 
 After seeing the awesome theme for Atom (seti-ui) and the awesome plugins work done for NERDTree and vim-airline and wanting something like this for Vim I decided to create my first plugin.
 
