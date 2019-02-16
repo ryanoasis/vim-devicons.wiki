@@ -14,6 +14,83 @@ If you installed and setup things correctly you should now see icons in the [sup
 
 [Lightline Setup](#lightline-setup) and [Powerline Setup](#powerline-setup) require some extra setup as shown below:
 
+### NERDTree
+
+Should work "out of the box", no particular configuration should be needed.
+
+```vim
+" Can be enabled or disabled
+let g:webdevicons_enable_nerdtree = 1
+```
+
+```vim
+" whether or not to show the nerdtree brackets around flags
+let g:webdevicons_conceal_nerdtree_brackets = 1
+```
+
+### Unite
+
+Should work "out of the box", no particular configuration should be needed.
+
+```vim
+" Can be enabled or disabled
+" adding the custom source to unite
+let g:webdevicons_enable_unite = 1
+```
+
+### Denite
+
+Should work "out of the box", no particular configuration should be needed.
+
+```vim
+" Can be enabled or disabled
+" Adding the custom source to denite
+let g:webdevicons_enable_denite = 1
+```
+
+### Vimfiler
+
+Should work "out of the box", no particular configuration should be needed.
+
+```vim
+" Can be enabled or disabled
+" adding the column to vimfiler
+let g:webdevicons_enable_vimfiler = 1
+```
+
+### CtrlP
+
+Should work "out of the box", no particular configuration should be needed.
+
+```vim
+" Can be enabled or disabled
+" add glyphs to all modes
+let g:webdevicons_enable_ctrlp = 1
+```
+
+### Airline
+
+Should work "out of the box", no particular configuration should be needed.
+
+```vim
+" adding to vim-airline's tabline
+let g:webdevicons_enable_airline_tabline = 1
+```
+
+```vim
+" adding to vim-airline's statusline
+let g:webdevicons_enable_airline_statusline = 1
+```
+
+### Startify
+
+Should work "out of the box", no particular configuration should be needed.
+
+```vim
+" Can be enabled or disabled
+" adding to vim-startify screen
+let g:webdevicons_enable_startify = 1
+```
 
 ### Lightline Setup
 
@@ -78,6 +155,15 @@ file format segment
 
 for full example see [sample file](https://github.com/ryanoasis/vim-devicons/wiki/samples/v0.10.x/powerline/themes/vim/default.json)
 
+### Flagship
+
+Should work "out of the box", no particular configuration should be needed.
+
+```vim
+" Can be enabled or disabled
+" adding to flagship's statusline
+let g:webdevicons_enable_flagship_statusline = 1
+```
 
 <!---
 Link References
