@@ -14,6 +14,10 @@ Without this, things break
 <a name="install-step2"></a>
 ### Step 2 `VimDevIcons Plugin`
 
+**Set VimDevIcons to load _after_ these plugins!**
+
+[NERDTree] | [vim-airline] | [CtrlP][ctrlpvim-CtrlP] | [powerline] | [Denite] | [unite] | [lightline.vim] | [vim-startify] | [vimfiler] | [flagship]
+
 Choose your favorite plugin manager
 
 #### [Pathogen](https://github.com/tpope/vim-pathogen)
@@ -52,12 +56,6 @@ Choose your favorite plugin manager
 ### Step 3 `Configure Vim`
 
 Add the following in your `.vimrc` or `.gvimrc`:
-
-#### Load Order
-
-**Set VimDevIcons to load _after_ these plugins!**
-
-[NERDTree] | [vim-airline] | [CtrlP][ctrlpvim-CtrlP] | [powerline] | [Denite] | [unite] | [lightline.vim] | [vim-startify] | [vimfiler] | [flagship]
 
 #### Set Encoding
 
