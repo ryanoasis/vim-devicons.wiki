@@ -99,12 +99,21 @@ Submitted issues should follow the [Issue Template][] as close as possible
 * update internal version references in all `.vim` files that have them
 * regenerate the vim doc automatically with `html2vimdoc`
   * e.g. 
-  ```bash
-  cd ~/vim-tools
-  html2vimdoc/bin/python ./html2vimdoc.py --file=devicons ~/projects/vim-devicons/readme.md > ~/projects/vim-devicons/doc/webdevicons.txt
-  cd ~/projects/vim-devicons/
+  ```sh
+  VIMDEVICONS=~/projects/vim-devicons/
+  VIMDEVICONSWIKI=~/projects/wiki.vim-devicons/
+  VIMDEVICONSDESC="**VimDevIcons**\n\nAdds Icons to Your Plugins"
+  cat ${VIMDEVICONSWIKI}ascii-logo.txt <(echo -e "${VIMDEVICONSDESC}") ${VIMDEVICONS}README.md <(echo -e "\n") ${VIMDEVICONSWIKI}Installation.md <(echo -e "\n") ${VIMDEVICONSWIKI}Usage.md <(echo -e "\n") ${VIMDEVICONSWIKI}Detailed-Features.md <(echo -e "\n") ${VIMDEVICONSWIKI}Extra-Configuration.md <(echo -e "\n") ${VIMDEVICONS}DEVELOPER.md <(echo -e "\n") ${VIMDEVICONSWIKI}FAQ-\&-Troubleshooting.md > /tmp/vim-devicons-combined-doc.md
+  # replace html tags (particularly images we have in the wiki pages):
+  sed -i 's/<[^>]*>//g' /tmp/vim-devicons-combined-doc.md
+  # replace markdown badge/tags with text friendly plugin description
+  sed -i 's/!\[.*\](.*)//g' /tmp/vim-devicons-combined-doc.md
   # for now do some basic search and replace to prevent issues with special characters:
-  sed -i 's/✅//' doc/webdevicons.txt
+  sed -i 's/✅//' /tmp/vim-devicons-combined-doc.md
+  cd ~/vim-tools
+  # NOTE: add '-v' option to html2vimdoc.py to debug
+  html2vimdoc/bin/python ./html2vimdoc.py --file=devicons /tmp/vim-devicons-combined-doc.md > /tmp/webdevicons.txt
+  cp /tmp/webdevicons.txt ${VIMDEVICONS}doc/webdevicons.txt
   ```
 * push the new branch
   * `git push -u origin <semver_based_branch_name>`
