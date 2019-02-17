@@ -53,17 +53,23 @@ Choose your favorite plugin manager
 
 Add the following in your `.vimrc` or `.gvimrc`:
 
-##### Set VimDevIcons to load _after_ these plugins!
+#### Load Order
+
+**Set VimDevIcons to load _after_ these plugins!**
 
 [NERDTree] | [vim-airline] | [CtrlP][ctrlpvim-CtrlP] | [powerline] | [Denite] | [unite] | [lightline.vim] | [vim-startify] | [vimfiler] | [flagship]
 
-##### Set encoding to UTF-8 to show glyphs
+#### Set Encoding
+
+**Set encoding to UTF-8 to show glyphs**
 
   ```vim
   set encoding=utf8
   ```
 
-##### Set Vim font to a Nerd Font
+#### Set Font
+
+**Set Vim font to a Nerd Font**
 
 Linux
  ```vim
@@ -88,12 +94,16 @@ set guifont=DroidSansMono_Nerd_Font:h11
 **Note:** if you don't set `guifont` then you'll have to set your terminal's
 font, else things break!
 
-##### If you use vim-airline you need this
+#### vim-airline
+
+**If you use vim-airline you need this:**
+
   ```vim
   let g:airline_powerline_fonts = 1
   ```
 
-##### vimrc examples
+#### vimrc examples
+
 * [Sample Windows vimrc configuration 1](https://github.com/ryanoasis/vim-devicons/wiki/samples/v0.10.x/.vimrc-windows-1)
 * [Sample Linux vimrc configuration 1](https://github.com/ryanoasis/vim-devicons/wiki/samples/v0.10.x/.vimrc-linux-1)
 
