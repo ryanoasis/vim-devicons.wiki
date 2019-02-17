@@ -129,7 +129,7 @@ Submitted issues should follow the [Issue Template][] as close as possible
   * `git push --tags`
 * add new release on GitHub
   * basically copy and paste the version changes from the `changelog.md`
-* Finally download release zip and upload to VimScripts
+* Finally download release zip and upload to [Vim Scripts (vim.org)](https://www.vim.org/scripts/)
 
 ## New Release VimScripts Upload
 
