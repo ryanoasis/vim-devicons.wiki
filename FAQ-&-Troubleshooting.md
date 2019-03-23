@@ -83,12 +83,12 @@ FAQ
 
 ### How did you get color matching based on file type in NERDtree?
 
-  * You can either use this additional plugin: [vim-nerdtree-syntax-highlight](https://github.com/tiagofumo/vim-nerdtree-syntax-highlight) created by [@tiagofumo](https://github.com/tiagofumo)
+  * You can either use this additional plugin: [vim-nerdtree-syntax-highlight](https://github.com/tiagofumo/vim-nerdtree-syntax-highlight) created by [@tiagofumo](https://github.com/tiagofumo) -- please note that this plugin has been known to cause slow navigation in NERDTree as documented here: https://github.com/tiagofumo/vim-nerdtree-syntax-highlight/issues/17
 
   * Or you can use my current settings from: https://github.com/scrooloose/nerdtree/issues/201#issuecomment-9954740
 
 	```vim
-	" NERDTress File highlighting
+	" NERDTrees File highlighting
 	function! NERDTreeHighlightFile(extension, fg, bg, guifg, guibg)
 	 exec 'autocmd FileType nerdtree highlight ' . a:extension .' ctermbg='. a:bg .' ctermfg='. a:fg .' guibg='. a:guibg .' guifg='. a:guifg
 	 exec 'autocmd FileType nerdtree syn match ' . a:extension .' #^\s\+.*'. a:extension .'$#'
@@ -126,7 +126,7 @@ FAQ
   * You can add something like this to your `vimrc`
 
 	```vim
-	" NERDTress File highlighting only the glyph/icon
+	" NERDTrees File highlighting only the glyph/icon
 	" test highlight just the glyph (icons) in nerdtree:
 	autocmd filetype nerdtree highlight haskell_icon ctermbg=none ctermfg=Red guifg=#ffa500
 	autocmd filetype nerdtree highlight html_icon ctermbg=none ctermfg=Red guifg=#ffa500
