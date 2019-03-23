@@ -83,7 +83,7 @@ FAQ
 
 ### How did you get color matching based on file type in NERDtree?
 
-  * You can either use this additional plugin: [vim-nerdtree-syntax-highlight](https://github.com/tiagofumo/vim-nerdtree-syntax-highlight) created by [@tiagofumo](https://github.com/tiagofumo) -- please note that this plugin has been known to cause slow navigation in NERDTree as documented here: https://github.com/tiagofumo/vim-nerdtree-syntax-highlight/issues/17
+  * You can either use this additional plugin: [vim-nerdtree-syntax-highlight](https://github.com/tiagofumo/vim-nerdtree-syntax-highlight) created by [@tiagofumo](https://github.com/tiagofumo) (please note that this plugin has been known to cause slow navigation in NERDTree as documented here: https://github.com/tiagofumo/vim-nerdtree-syntax-highlight/issues/17)
 
   * Or you can use my current settings from: https://github.com/scrooloose/nerdtree/issues/201#issuecomment-9954740
 
