@@ -8,4 +8,4 @@
 
 ## Travis CI
 
-Todo
+There are currently no unit tests but linting is now in place with vint
