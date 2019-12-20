@@ -12,13 +12,13 @@ Detailed Features
   * [CtrlP][ctrlpvim-CtrlP] (All modes now supported)
       * Using the version hosted on [vimscripts](http://www.vim.org/scripts/script.php?script_id=3736) in favor of GitHub will lead to a outdated message, and icons will fail to show.
   * [powerline][] (statusline)
-    * see: [powerline setup](#powerline-setup)
+    * see: [powerline setup](../usage#powerline-setup)
   * [Denite]
     * Currently supports `file_rec`, `file_old`, `buffer`, and `directory_rec`
   * [unite]
     * Currently supports `file`, `file_rec`, `buffer`, `file_rec/async`, and `file_rec/neovim`
   * [lightline.vim][] (statusline)
-    * see: [lightline setup](#lightline-setup)
+    * see: [lightline setup](../usage#lightline-setup)
   * [vim-startify]
   * [vimfiler]
   * [flagship]
