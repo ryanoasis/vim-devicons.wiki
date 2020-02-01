@@ -24,6 +24,7 @@
 * [vimfiler](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#vimfiler)
 * [nerdtree-git-plugin](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#nerdtree-git-plugin)
 * [flagship](https://github.com/ryanoasis/vim-devicons/wiki/screenshots#flagship)
+* [fern.vim](https://github.com/ryanoasis/vim-devicons/wiki/Screenshots#fernvim)
 
 ### [Examples](https://github.com/ryanoasis/vim-devicons/wiki/examples)
 
