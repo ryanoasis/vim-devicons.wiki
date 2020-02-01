@@ -81,6 +81,11 @@ since [v0.7.0](https://github.com/ryanoasis/vim-devicons/milestones/v0.7.0)
 
 ![image](https://github.com/ryanoasis/vim-devicons/wiki/screenshots/v0.8.x/nerdtree-git-plugin-valign-off-sample.png)
 
+### [fern.vim][]
+
+* with [fern-renderer-devicons.vim][]
+
+![fern.vim](https://user-images.githubusercontent.com/546312/73591466-0b63e980-4532-11ea-89a6-c289455b4168.png)
 
 ### Different patched fonts example
 
@@ -150,3 +155,5 @@ Link References
 [img-visual-toc-api]:https://github.com/ryanoasis/vim-devicons/wiki/screenshots/v1.0.0/branding-logo-api-sm.png
 [img-visual-toc-patched-fonts]:https://raw.githubusercontent.com/ryanoasis/nerd-fonts/master/images/nerd-fonts-character-logo-md.png
 [img-visual-toc-fonts-patcher]:https://raw.githubusercontent.com/ryanoasis/nerd-fonts/master/images/nerd-fonts-patcher-logo-md.png
+[fern.vim]: https://github.com/lambdalisue/fern.vim
+[fern-renderer-devicons.vim]: https://github.com/lambdalisue/fern-renderer-devicons.vim
