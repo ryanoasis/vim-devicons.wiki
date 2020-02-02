@@ -83,6 +83,16 @@ let g:WebDevIconsNerdTreeGitPluginForceVAlign = 1
 ```vim
 " Adding the custom source to denite
 let g:webdevicons_enable_denite = 1
+``` 
+
+```vim
+" The amount of space to use after the glyph character in vim-airline tabline(default '')
+let g:WebDevIconsTabAirLineAfterGlyphPadding = ' '
+```
+
+```vim
+" The amount of space to use before the glyph character in vim-airline tabline(default ' ')
+let g:WebDevIconsTabAirLineBeforeGlyphPadding = ' '
 ```
 
 ### Character Mappings
