@@ -238,4 +238,4 @@ Link References
 [Nerd Fonts]:https://github.com/ryanoasis/nerd-fonts
 [Nerd Font]:https://github.com/ryanoasis/nerd-fonts
 [Nerd Fonts `fontconfig`]:https://github.com/ryanoasis/nerd-fonts/blob/master/10-nerd-font-symbols.conf
-[Character Mappings]:https://github.com/ryanoasis/vim-devicons#character-mappings
+[Character Mappings]:https://github.com/ryanoasis/vim-devicons/wiki/Extra-Configuration#character-mappings
