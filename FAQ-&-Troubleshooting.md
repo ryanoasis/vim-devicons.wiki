@@ -206,9 +206,10 @@ VimDevIcons was desired to work with [Nerd Fonts], however you do *not* have to 
 
 > fontconfig fallback
 
-1. Install the NERD Font symbol fonts:
+1. Install one of the NERD Font symbol fonts:
 
 * [Symbols Nerd Font:style=1000-em](https://github.com/ryanoasis/nerd-fonts/blob/master/src/glyphs/Symbols-1000-em%20Nerd%20Font%20Complete.ttf)
+* OR:
 * [Symbols Nerd Font:style=2048-em](https://github.com/ryanoasis/nerd-fonts/blob/master/src/glyphs/Symbols-2048-em%20Nerd%20Font%20Complete.ttf)
 
 2. Install [10-nerd-font-symbols.conf](https://github.com/ryanoasis/nerd-fonts/blob/master/10-nerd-font-symbols.conf) for Fontconfig
