@@ -32,3 +32,13 @@ vim viml vim-plugins vim-scripts theme icons nerd-fonts filetype nerdtree vim-ai
 - logo bar utf-8 bomb and system logo > color > color balance: red: 81; green: 41; blue: 16
 - ln and cn > color > hue saturation: hue: -65; lightness: 0; saturation: 90
 - for other dark text: 
+
+
+### August 18 2019 (updating description because social doesn't put the :symbols: emoji obviously GitHub specific:
+* also removed 'glyphs' just simplify and call 'icons' even if inaccurate
+* streamlined the text to be less wordy in general: -popular, etc.
+* added more plugins to list
+
+Adds file type icons to Vim plugins such as: NERDTree, vim-airline, CtrlP, unite, Denite, lightline, vim-startify and many more
+
+
