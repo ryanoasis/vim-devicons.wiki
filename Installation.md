@@ -48,6 +48,18 @@ Choose your favorite plugin manager
        :so ~/.vimrc
        :PluginInstall
        ```
+#### [Plug](https://github.com/junegunn/vim-plug)
+  * Add to your `call plug#begin...call plug#end()`:
+
+       ```vim
+       Plug 'ryanoasis/vim-devicons'
+       ```
+  * And install it:
+
+       ```vim
+       :so ~/.vimrc
+       :PlugInstall
+       ```
 
 #### Manual
   *  copy all of the files into your `~/.vim` directory
