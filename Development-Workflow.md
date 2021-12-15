@@ -47,7 +47,8 @@ Theses details are for contributors not general VimDevIcon plugin users :wink:
 - There are no squashing requirements at the moment
 - Each release will have a tag and a branch
   - Tags will follow format of: `vMAJOR.MINOR.PATCH`
-  - Braches will follow format of: `MAJOR.MINOR.PATCH`
+  - Branches will follow format of: `MAJOR.MINOR.PATCH`
+- We are no longer creating tags/releases (more info)
 
 ## Branch Conventions
 
@@ -150,6 +151,16 @@ Submitted issues should follow the [Issue Template][] as close as possible
 * Upload latest release zip to [VimScripts][]: http://www.vim.org/scripts/script.php?script_id=5114
  * For "**script version**" enter `vx.x.x`
  * For "**version comment**" enter `https://github.com/ryanoasis/vim-devicons/releases/tag/vx.x.x`
+
+## Old release process for historical records (deprecated)
+
+- We are no longer creating tags/releases because for Vim it really doesn't make sense as 99% of plugin users are going to simply clone from the `master` branch. The only thing we miss out on here is creating versioned releases and posting those to [Vim Scripts (vim.org)](https://www.vim.org/scripts/). I would like to restore this but only if it is through something like Github Actions so it happens automatically and does not slow down development.
+
+* I try to group fixes into milestones/versions
+  * If your bug or PR is *not* trivial it will likely end up in the next **MINOR** version
+  * If your bug or PR *is* trivial *or* critical it will likely end up in the next **PATCH** version
+* Most of the time PRs and fixes are *not* merged directly into `master` without being present on a new versioned branch
+  * Sometimes for small items I will make exceptions to get the fix or readme change on master sooner but even after there will *always* be a versioned branch to keep track of each release
 
 ## Code Standards
 
