@@ -48,7 +48,7 @@ Theses details are for contributors not general VimDevIcon plugin users :wink:
 - Each release will have a tag and a branch
   - Tags will follow format of: `vMAJOR.MINOR.PATCH`
   - Branches will follow format of: `MAJOR.MINOR.PATCH`
-- We are no longer creating tags/releases (more info)
+- We are no longer creating tags/releases [(more info)](https://github.com/ryanoasis/vim-devicons/wiki/Development-Workflow#old-release-process-for-historical-records-deprecated)
 
 ## Branch Conventions
 
