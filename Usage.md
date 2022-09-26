@@ -153,7 +153,7 @@ file format segment
  }
 ```
 
-for full example see [sample file](https://github.com/ryanoasis/vim-devicons/wiki/samples/v0.10.x/powerline/themes/vim/default.json)
+for full example see [sample file](https://github.com/ryanoasis/vim-devicons/wiki/samples/v0.8.x/powerline/themes/vim/default.json)
 
 ### Flagship
 
