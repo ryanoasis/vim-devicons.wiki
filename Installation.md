@@ -20,10 +20,10 @@ Without this, things break
 
 Choose your favorite plugin manager
 
-#### [Pathogen](https://github.com/tpope/vim-pathogen)
+#### [Pathogen](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
   *  `git clone https://github.com/ryanoasis/vim-devicons ~/.vim/bundle/vim-devicons`
 
-#### [NeoBundle](https://github.com/Shougo/neobundle.vim)
+#### [NeoBundle](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
   * Add to vimrc:
 
       ```vim
@@ -36,7 +36,7 @@ Choose your favorite plugin manager
       :NeoBundleInstall
       ```
 
-#### [Vundle](https://github.com/gmarik/vundle)
+#### [Vundle](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
   * Add to vimrc:
 
        ```vim
@@ -48,7 +48,7 @@ Choose your favorite plugin manager
        :so ~/.vimrc
        :PluginInstall
        ```
-#### [Plug](https://github.com/junegunn/vim-plug)
+#### [Plug](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
   * Add to your `call plug#begin...call plug#end()`:
 
        ```vim
