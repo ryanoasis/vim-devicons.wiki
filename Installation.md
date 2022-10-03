@@ -8,7 +8,7 @@ Detailed Installation
 <a name="install-step1"></a>
 ### Step 1 `Nerd Font`
 
-Get a [**Nerd Font!**][font-installation] or [patch your own.][nerd-fonts-patcher]
+Get a [**Nerd Font!**](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) or [patch your own.](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
 Without this, things break
 
 <a name="install-step2"></a>
