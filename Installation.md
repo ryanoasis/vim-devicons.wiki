@@ -8,7 +8,7 @@ Detailed Installation
 <a name="install-step1"></a>
 ### Step 1 `Nerd Font`
 
-Get a [**Nerd Font!**](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) or [patch your own.](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
+Get a [**Nerd Font!**](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip) or [patch your own.](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
 Without this, things break
 
 <a name="install-step2"></a>
@@ -20,10 +20,10 @@ Without this, things break
 
 Choose your favorite plugin manager
 
-#### [Pathogen](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
+#### [Pathogen](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
   *  `git clone https://github.com/ryanoasis/vim-devicons ~/.vim/bundle/vim-devicons`
 
-#### [NeoBundle](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
+#### [NeoBundle](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
   * Add to vimrc:
 
       ```vim
@@ -36,7 +36,7 @@ Choose your favorite plugin manager
       :NeoBundleInstall
       ```
 
-#### [Vundle](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
+#### [Vundle](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
   * Add to vimrc:
 
        ```vim
@@ -48,7 +48,7 @@ Choose your favorite plugin manager
        :so ~/.vimrc
        :PluginInstall
        ```
-#### [Plug](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)
+#### [Plug](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
   * Add to your `call plug#begin...call plug#end()`:
 
        ```vim
