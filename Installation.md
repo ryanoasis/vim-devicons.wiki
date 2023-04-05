@@ -8,7 +8,7 @@ Detailed Installation
 <a name="install-step1"></a>
 ### Step 1 `Nerd Font`
 
-Get a [**Nerd Font!**](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip) or [patch your own.](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
+Get a [**Nerd Font!**][font-installation] or [patch your own.][nerd-fonts-patcher]
 Without this, things break
 
 <a name="install-step2"></a>
@@ -20,10 +20,10 @@ Without this, things break
 
 Choose your favorite plugin manager
 
-#### [Pathogen](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
+#### [Pathogen](https://github.com/tpope/vim-pathogen)
   *  `git clone https://github.com/ryanoasis/vim-devicons ~/.vim/bundle/vim-devicons`
 
-#### [NeoBundle](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
+#### [NeoBundle](https://github.com/Shougo/neobundle.vim)
   * Add to vimrc:
 
       ```vim
@@ -36,7 +36,7 @@ Choose your favorite plugin manager
       :NeoBundleInstall
       ```
 
-#### [Vundle](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
+#### [Vundle](https://github.com/gmarik/vundle)
   * Add to vimrc:
 
        ```vim
@@ -48,7 +48,7 @@ Choose your favorite plugin manager
        :so ~/.vimrc
        :PluginInstall
        ```
-#### [Plug](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
+#### [Plug](https://github.com/junegunn/vim-plug)
   * Add to your `call plug#begin...call plug#end()`:
 
        ```vim
@@ -114,7 +114,7 @@ font, else things break!
 
 #### vimrc examples
 
-* [Sample Windows vimrc configuration 1](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip)
+* [Sample Windows vimrc configuration 1](https://github.com/ryanoasis/vim-devicons/wiki/samples/v0.10.x/.vimrc-windows-1)
 * [Sample Linux vimrc configuration 1](https://github.com/ryanoasis/vim-devicons/wiki/samples/v0.10.x/.vimrc-linux-1)
 
 <br />
