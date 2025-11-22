@@ -87,10 +87,13 @@ since [v0.7.0](https://github.com/ryanoasis/vim-devicons/milestones/v0.7.0)
 
 ![fern.vim](https://user-images.githubusercontent.com/546312/73591466-0b63e980-4532-11ea-89a6-c289455b4168.png)
 
+### [fuzzbox.vim][fuzzbox.vim]
+
+<img alt="fuzzbox-devicons" src="https://github.com/user-attachments/assets/e5ceff7b-e991-45fd-a42b-a831e7a5e9bc" />
+
 ### Different patched fonts example
 
 ![image](https://raw.githubusercontent.com/wiki/ryanoasis/vim-devicons/screenshots/v0.8.x/different-fonts-sample.png)
-
 
 ### Various Terminal Emulators
 
@@ -141,6 +144,7 @@ Link References
 [ctrlpvim-CtrlP]:https://github.com/ctrlpvim/ctrlp.vim
 [powerline]:https://github.com/powerline/powerline
 [vim-startify]:https://github.com/mhinz/vim-startify
+[fuzzbox.vim]:https://github.com/vim-fuzzbox/fuzzbox.vim
 
 [vim-devicons-repo]:https://github.com/ryanoasis/vim-devicons
 [vim-devicons-polls]:https://github.com/ryanoasis/vim-devicons/labels/poll
